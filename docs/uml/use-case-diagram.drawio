@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" modified="2026-12-07T14:11:00.000Z" agent="GeoAssist" version="24.0.0" type="device">
+  <diagram id="geoassist-use-case-diagram" name="Diagramme de cas d'utilisation">
+    <mxGraphModel dx="1100" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="1070" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- System Boundary -->
+        <mxCell id="system-geoassist" value="GeoAssist" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;strokeWidth=2;verticalAlign=top;align=center;fontStyle=1;fontSize=16;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="240" y="20" width="560" height="1020" as="geometry" />
+        </mxCell>
+
+        <!-- Primary Actors (Left Side Only) -->
+        <mxCell id="actor-client" value="Client" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="260" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-technicien" value="Technicien" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="730" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Client Use Cases (Top Band) -->
+        <mxCell id="uc-1" value="Consulter les secteurs actifs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="70" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-2" value="Consulter ses sites (liste et carte)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="120" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-3" value="Créer un site géolocalisé" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="170" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-4" value="Modifier les informations d'un site" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="220" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-5" value="Signaler une panne sur un site" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="270" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-6" value="Consulter et filtrer ses signalements" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="320" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-7" value="Consulter les statistiques par secteur et période" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="370" width="400" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Shared Use Cases (Middle Band) -->
+        <mxCell id="uc-8" value="Se connecter" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="320" y="435" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-9" value="Se déconnecter" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="320" y="485" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-10" value="Consulter le détail et l'historique d'une intervention" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="320" y="535" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-11" value="Ajouter une note avant clôture" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="320" y="585" width="400" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Technicien Use Cases (Bottom Band) -->
+        <mxCell id="uc-12" value="Déclarer sa disponibilité" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="650" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-13" value="Enregistrer sa position (GPS ou carte)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="700" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-14" value="Rechercher les interventions proches (0,1 à 50 km)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="750" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-15" value="Prendre en charge une intervention" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="800" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-16" value="Consulter ses missions affectées" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="850" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-17" value="Démarrer une mission (En cours)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="900" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-18" value="Clôturer une mission (Terminée)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="950" width="400" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Client Associations (Top + Shared) -->
+        <mxCell id="link-c-1" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-2" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-3" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-4" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-5" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-6" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-7" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-8" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-9" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-9"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-10" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-10"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-c-11" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-client" target="uc-11"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Technicien Associations (Shared + Bottom) -->
+        <mxCell id="link-t-8" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-9" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-9"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-10" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-10"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-11" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-11"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-12" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-12"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-13" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-13"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-14" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-14"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-15" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-15"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-16" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-16"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-17" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-17"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="link-t-18" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-technicien" target="uc-18"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
