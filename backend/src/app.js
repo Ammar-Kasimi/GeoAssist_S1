@@ -1,5 +1,7 @@
 import express from 'express';
 import cors from 'cors';
+import swaggerUi from 'swagger-ui-express';
+import swaggerDocument from './config/swagger.js';
 import authRoutes from './routes/AuthRoutes.js';
 import secteurRoutes from './routes/secteurRoutes.js';
 import siteRoutes from './routes/siteRoutes.js';
@@ -20,6 +22,8 @@ app.use(express.json());
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok' });
 });
+
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));
 
 app.use('/api/auth', authRoutes);
 app.use('/api/secteurs', secteurRoutes);
